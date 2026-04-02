@@ -35,3 +35,7 @@ if ( ! defined( 'ESPG_URL' ) ) {
 require_once ESPG_PATH . 'includes/Plugin.php';
 
 \ESPG\Plugin::init();
+
+// ─── Auto-updater desde GitHub ──────────────────────────────────────────────
+require_once __DIR__ . '/class-github-updater.php';
+new GitHub_Updater( __FILE__, 'hardmandog', 'elementor-synced-product-gallery' );
